@@ -1,6 +1,6 @@
 // İlerleme kaydı, seri, tekrar zamanlaması ve ağırlıklar
 'use strict';
-const KEY = 'kulak-teli',
+const KEY = 'kulak-teli', // eski ad; değişirse kayıtlı ilerleme kaybolur
   blank = () => ({
     v: 1,
     epoch: 0,

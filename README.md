@@ -1,4 +1,4 @@
-# Kulak Teli
+# Earaining
 
 Gitaristler için telefonda günlük kulak eğitimi. Dersler bir gitar sapı üzerinde perde perde ilerler: 11 ünite, 50 ders.
 
